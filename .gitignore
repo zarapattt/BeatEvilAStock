@@ -1,0 +1,41 @@
+# === 游戏发布压缩包 ===
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# === 设计参考图与原始资料 (Root) ===
+# 所有的示例图/参考图
+shili*.png
+# 根目录下的原始素材文件 (已同步至 assets/ 目录)
+# 为保护资产，建议只托管 assets/ 内的结构化资源
+/灰灰*.png
+/阿熙*.png
+/朦胧的太阳*.png
+/霜晨*.png
+/susu*.png
+/了了子.png
+/afs*.png
+/arrow*.png
+/attack*.png
+/bg02.png
+/boss*.png
+/btn*.png
+/exp.png
+/infobg*.png
+/map.png
+/monster*.png
+/role*.png
+/skill*.png
+
+# === 临时文件与系统缓存 ===
+temp_release/
+.DS_Store
+Thumbs.db
+*.log
+
+# === 编辑器与IDE配置 ===
+.vscode/
+.idea/
+*.swp
+*.bak

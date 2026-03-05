@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爆打邪恶的A股</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=ZCOOL+KuaiLe&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+
+        <!-- UI Elements -->
+        <div id="ui-overlay">
+            <div id="top-bar">
+                <div class="stat-item">
+                    <span class="label">等级: </span><span id="level-val">1</span>
+                </div>
+                <div id="xp-bar-container">
+                    <div id="xp-bar-fill"></div>
+                </div>
+                <div class="stat-item">
+                    <span class="label">时间: </span><span id="timer-val">00:00</span>
+                </div>
+            </div>
+
+            <div id="hp-bar-container">
+                <div id="hp-bar-fill"></div>
+                <span id="hp-text">100 / 100</span>
+            </div>
+
+            <div id="kill-count">击败数: <span id="kill-val">0</span></div>
+
+            <button id="return-to-select-btn">返回选角</button>
+        </div>
+
+        <!-- Screens -->
+        <div id="start-screen" class="overlay-screen active">
+            <img id="game-title-img" src="./assets/afs02.png" alt="游戏名称">
+            <img id="game-subtitle-img" src="./assets/afs03.png" alt="副标题">
+            <button id="to-char-select-btn"></button>
+            <div id="start-controls-hint">
+                WASD移动/自动攻击
+            </div>
+        </div>
+    </div>
+
+    <!-- Character Selection Screen -->
+    <div id="char-select-screen" class="overlay-screen">
+        <div class="char-select-wrapper">
+            <!-- Navigation Arrows -->
+            <img id="prev-char-btn" src="./assets/arrow01.png" class="nav-arrow left-arrow">
+            <img id="next-char-btn" src="./assets/arrow01.png" class="nav-arrow right-arrow">
+
+            <!-- Main Character Card -->
+            <div id="char-focus-display">
+                <img id="focus-char-img" src="" alt="角色立绘">
+            </div>
+
+            <!-- Thumbnails Bar -->
+            <div id="char-thumbnails-container">
+                <!-- Dynamic -->
+            </div>
+
+            <!-- Action Button -->
+            <div class="selection-actions">
+                <button id="start-btn">开启征程</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Character Intro Popup -->
+    <div id="char-intro-popup" class="overlay-screen">
+        <div class="content intro-content">
+            <img id="intro-img" src="" alt="角色详情">
+            <button id="close-intro-btn">了解，即刻出征！</button>
+        </div>
+    </div>
+    <div id="level-up-screen" class="overlay-screen">
+        <div class="level-up-container">
+            <img src="./assets/afs_01.png" class="level-up-header">
+            <div class="level-up-body">
+                <div id="upgrade-options">
+                    <!-- Options dynamicly generated in main.js -->
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div id="game-over-screen" class="overlay-screen">
+        <img id="game-over-title-img" src="./assets/afs04.png" alt="星落">
+        <div id="game-over-stats">
+            最终等级: <span id="final-level">1</span> | 击败妖物: <span id="final-kills">0</span>
+        </div>
+        <button id="restart-btn">重振A股</button>
+    </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
